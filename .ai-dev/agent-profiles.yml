@@ -1,0 +1,19 @@
+agent_profiles:
+  cc-glm52:
+    cli: claude
+    backend: glm
+    base_url: "https://ark.cn-beijing.volces.com/api/coding"
+    auth_env: "CC_GLM52_TOKEN"
+    auth_env_fallback: "ANTHROPIC_AUTH_TOKEN"
+    auth_target: "ANTHROPIC_AUTH_TOKEN"
+    model: "glm-5.2"
+    invocation: headless
+    extra_env:
+      ANTHROPIC_BASE_URL: "https://ark.cn-beijing.volces.com/api/coding"
+      ANTHROPIC_MODEL: "glm-5.2"
+    env_strip_pattern: "^(CLAUDE_CODE_|CLAUDECODE$|AI_AGENT$|CLAUDE_EFFORT$)"
+role_defaults:
+  implementer: cc-glm52
+  reviewer: cc-glm52
+  spec_gap_analyst: cc-glm52
+  planner: cc-glm52

@@ -1,0 +1,11 @@
+# v0.7 capstone throwaway target state. The orchestrator's runtime artifacts
+# (feature runs, lane worktrees) are throwaway demo output here, NOT committed
+# state - but the profile registry IS committed so `--repo-root` resolves it.
+.ai-dev/*
+!.ai-dev/agent-profiles.yml
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
